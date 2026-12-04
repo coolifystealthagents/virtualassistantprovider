@@ -1,3 +1,4 @@
+import { isPruned } from '../lib/approved-pruning';
 export type EditorialSection = {
   id: string;
   heading: string;
@@ -116,7 +117,7 @@ import { oct25ResearchPosts } from './oct25-research-publications';
 import { oct26ResearchPosts } from './oct26-research-publications';
 import { oct27ResearchPosts } from './oct27-research-publications';
 
-export const publishedBlogPosts: readonly Publication[] = [
+const sourceBlogPosts: readonly Publication[] = [
   ...nov24BlogPublications,
   ...nov23BlogPublications,
   ...nov22BlogPublications,
@@ -139,17 +140,7 @@ export const publishedBlogPosts: readonly Publication[] = [
   ...oct26BlogPosts,
   ...oct25BlogPosts,
   ...oct22BlogPosts,
-  {
-    publicationStatus: 'reviewed', kind: 'blog', slug: 'executive-assistant-philippines-hiring-guide',
-    title: 'Executive assistant Philippines: a safe hiring guide',
-    description: 'Build an executive support role around calendar, inbox, travel, and follow-through with explicit privacy and decision boundaries.',
-    published: '2026-07-25', updated: '2026-10-16', readingMinutes: 12,
-    heroImage: '/featured/executive-assistant-philippines-hiring-guide.png', heroAlt: 'Executive assistant preparing calendar and meeting priorities', topic: 'Executive support',
-    relatedService: { href: '/services/executive-assistant-staffing', label: 'Executive assistant staffing' }, relatedResource: { href: '/research/hire-virtual-assistant-philippines-evidence-guide', label: 'Philippines hiring evidence guide' },
-    sources: [{ label: 'NIST access control guidance', href: 'https://csrc.nist.gov/projects/access-control' }, { label: 'CISA account security guidance', href: 'https://www.cisa.gov/secure-our-world/use-strong-passwords' }],
-    sections: roleSections('executive assistant', 'calendar coordination, inbox triage, travel research, and meeting follow-through', 'commitments, spending, private correspondence, legal matters, and sensitive personnel choices'),
-  }
-];
+  ];
 
 const researchSections = (question: string, limits: string): readonly EditorialSection[] => [
   { id: 'research-question', heading: 'Define the decision before collecting evidence', paragraphs: [`This report asks ${question}. The review favors official statistics, laws, standards bodies, and clearly identified first-party material.`, 'Country and sector evidence can frame a buyer question, but it cannot prove the skill, reliability, setup, or outcome of one candidate or provider.'], subheadings: [{ id: 'evidence-boundary', heading: 'Keep the evidence boundary visible', body: limits }] },
@@ -159,7 +150,7 @@ const researchSections = (question: string, limits: string): readonly EditorialS
   { id: 'decision-checklist', heading: 'Use a final decision checklist', paragraphs: ['Confirm the task scope, work sample, reviewer, schedule, access plan, management model, complete price, replacement terms, and offboarding steps in writing.', 'A defensible decision combines source context with individual proof. Where legal, tax, privacy, employment, or professional duties matter, obtain advice for the actual relationship and jurisdiction.'] },
 ];
 
-export const publishedResearchPosts: readonly Publication[] = [
+const sourceResearchPosts: readonly Publication[] = [
   ...nov24ResearchPublications,
   ...nov23ResearchPublications,
   ...nov22ResearchPublications,
@@ -182,13 +173,10 @@ export const publishedResearchPosts: readonly Publication[] = [
   ...oct26ResearchPosts,
   ...oct25ResearchPosts,
   ...oct22ResearchPosts,
-  {
-    publicationStatus: 'reviewed', kind: 'research', slug: 'hire-virtual-assistant-philippines-evidence-guide', title: 'Hire virtual assistant Philippines: an evidence guide for 2026', description: 'Use country data, a paid work sample, and clear access rules to plan a Philippines-based virtual assistant hire without turning national signals into candidate claims.', published: '2026-07-22', updated: '2026-10-16', readingMinutes: 13,
-    heroImage: '/featured/hire-virtual-assistant-philippines-evidence-guide.png', heroAlt: 'Evidence checklist for hiring a Philippines-based virtual assistant', topic: 'Hiring evidence', relatedService: { href: '/services', label: 'Explore staffing services' }, relatedResource: { href: '/blog/executive-assistant-philippines-hiring-guide', label: 'Executive assistant hiring guide' },
-    sources: [{ label: 'IT and Business Process Association of the Philippines', href: 'https://ibpap.org/' }, { label: 'World Bank Philippines data', href: 'https://data.worldbank.org/country/philippines' }, { label: 'NIST access control project', href: 'https://csrc.nist.gov/projects/access-control' }], sections: researchSections('which evidence helps a buyer plan a Philippines-based hire', 'National figures describe a labor and infrastructure setting. They do not measure one applicant, home office, provider, or business outcome.'),
-  }
-];
+  ];
 
+export const publishedBlogPosts = sourceBlogPosts.filter(post => !isPruned('/blog/' + post.slug));
+export const publishedResearchPosts = sourceResearchPosts.filter(post => !isPruned('/research/' + post.slug));
 export const publishedEditorialPosts = [...publishedBlogPosts, ...publishedResearchPosts] as const;
 export const retainedArticleCount = publishedEditorialPosts.length;
 export const originalGeneratedArticleCount = 669;

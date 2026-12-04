@@ -23,6 +23,7 @@ export default function Research() {
     url: `${baseUrl}/research`,
     mainEntity: { '@type': 'ItemList', numberOfItems: publishedResearchPosts.length, itemListElement: publishedResearchPosts.map((post, index) => ({ '@type': 'ListItem', position: index + 1, url: `${baseUrl}/research/${post.slug}`, name: post.title })) },
   };
+  if (!publishedResearchPosts.length) return <><Header /><main><h1>Research</h1><p>No articles are currently published.</p></main><Footer /></>;
   const [featured, ...rest] = publishedResearchPosts;
 
   return (

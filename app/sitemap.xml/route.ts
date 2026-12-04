@@ -1,3 +1,4 @@
+import { pruneSitemap } from '../../lib/pruned-sitemap';
 import { fleetServices } from '../fleet-content';
 import { publishedBlogPosts, publishedResearchPosts } from '../publication-manifest';
 
@@ -21,7 +22,7 @@ const escapeXml = (value: string) => value
   .replaceAll('"', '&quot;')
   .replaceAll("'", '&apos;');
 
-export async function GET() {
+async function renderSitemap() {
   const servicePaths = fleetServices.map((service) => `/services/${service.slug}`);
   const editorialPaths = [
     ...publishedBlogPosts.map((post) => `/blog/${post.slug}`),
@@ -33,3 +34,5 @@ export async function GET() {
 
   return new Response(xml, { headers: { 'Content-Type': 'application/xml; charset=utf-8' } });
 }
+
+export const GET = pruneSitemap(renderSitemap);

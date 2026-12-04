@@ -8,6 +8,7 @@ const formatDate = (date: string) => new Intl.DateTimeFormat('en-US', { month: '
 export function BlogListing({ page = 1 }: { page?: number }) {
   if (page !== 1) return null;
   const featured = publishedBlogPosts.find((post) => post.slug === 'executive-assistant-philippines-hiring-guide') ?? publishedBlogPosts[0];
+  if (!publishedBlogPosts.length) return <><Header /><main><h1>Blog</h1><p>No articles are currently published.</p></main><Footer /></>;
   const rest = publishedBlogPosts.filter((post) => post.slug !== featured.slug);
 
   return (
