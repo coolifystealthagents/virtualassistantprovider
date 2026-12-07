@@ -1,3 +1,4 @@
+import { stockCover } from "../lib/site-stock.mjs";
 import { isPruned } from '../lib/approved-pruning';
 export type EditorialSection = {
   id: string;
@@ -175,8 +176,8 @@ const sourceResearchPosts: readonly Publication[] = [
   ...oct22ResearchPosts,
   ];
 
-export const publishedBlogPosts = sourceBlogPosts.filter(post => !isPruned('/blog/' + post.slug));
-export const publishedResearchPosts = sourceResearchPosts.filter(post => !isPruned('/research/' + post.slug));
+export const publishedBlogPosts = sourceBlogPosts.filter(post => !isPruned('/blog/' + post.slug)).map(post => ({ ...post, heroImage: stockCover(post.slug), thumbnail: stockCover(post.slug), heroAlt: post.title }));
+export const publishedResearchPosts = sourceResearchPosts.filter(post => !isPruned('/research/' + post.slug)).map(post => ({ ...post, heroImage: stockCover(post.slug), thumbnail: stockCover(post.slug), heroAlt: post.title }));
 export const publishedEditorialPosts = [...publishedBlogPosts, ...publishedResearchPosts] as const;
 export const retainedArticleCount = publishedEditorialPosts.length;
 export const originalGeneratedArticleCount = 669;
