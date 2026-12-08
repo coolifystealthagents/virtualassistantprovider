@@ -4149,7 +4149,7 @@ main {
   line-height: 1.6;
 }
 
-.va-art-banner-cta {
+.va-art-prose a.va-art-banner-cta {
   display: inline-flex;
   flex: 0 0 auto;
   align-items: center;
@@ -4163,10 +4163,11 @@ main {
   font-size: 13px;
   font-weight: 700;
   text-decoration: none;
+  text-underline-offset: 0;
   white-space: nowrap;
 }
 
-.va-art-banner-cta:hover {
+.va-art-prose a.va-art-banner-cta:hover {
   background: #ffe17a;
   text-decoration: none;
 }
@@ -4367,7 +4368,7 @@ main {
     padding: 24px;
   }
 
-  .va-art-banner-cta {
+  .va-art-prose a.va-art-banner-cta {
     width: 100%;
     white-space: normal;
   }

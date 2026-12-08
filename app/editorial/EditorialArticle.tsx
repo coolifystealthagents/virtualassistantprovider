@@ -96,7 +96,7 @@ export function EditorialArticle({ post, children }: { post: Publication; childr
     ...(section.subheadings?.map((subheading) => ({ id: subheading.id, label: subheading.heading, level: 3 as const })) ?? []),
   ]);
   if (owner) {
-    if (post.faq?.length) toc.push({ id: 'faq', label: 'FAQ', level: 2 });
+    if (post.faq?.length) toc.push({ id: 'faq-heading', label: 'FAQ', level: 2 });
   } else {
     toc.push(
       { id: 'article-sources', label: 'Sources', level: 2 },
