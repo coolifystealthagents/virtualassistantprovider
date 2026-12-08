@@ -1,0 +1,28 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-alumni-donor-record-cleanup-queue",
+  "before_path": "publishing/humanizer/virtual-assistant-alumni-donor-record-cleanup-queue.before.md",
+  "before_sha256": "ac3b66d77b53dbea5ae7900fae53fc61199cd48e6af826c3981f0d85ff1d513e",
+  "audit_path": "publishing/humanizer/virtual-assistant-alumni-donor-record-cleanup-queue.audit.md",
+  "final_sha256": "6d0309fea79a622c1ff2e8f2662f90c00617e4f8d8264cdc3c015e98725d350d",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Understanding the importance of donor record cleanup",
+    "Setting up a cleanup queue for VAs",
+    "Best practices for data accuracy and security",
+    "Monitoring progress and quality control",
+    "FAQ",
+    "How to prioritize donor records for cleanup?",
+    "What data privacy considerations apply?",
+    "How to track VA progress on cleanup tasks?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

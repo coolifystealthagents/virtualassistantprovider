@@ -5,7 +5,24 @@ export type EditorialSection = {
   heading: string;
   paragraphs: readonly string[];
   subheadings?: readonly { id: string; heading: string; body: string }[];
+  blocks?: readonly ArticleBlock[];
 };
+
+export type ArticleBlock =
+  | { type: 'paragraph'; text: string }
+  | { type: 'table'; columns: readonly string[]; rows: readonly (readonly string[])[]; caption?: string }
+  | { type: 'checklist'; items: readonly string[] };
+
+export type ArticleBanner = {
+  eyebrow: string;
+  heading: string;
+  body: string;
+  ctaLabel: string;
+  ctaHref: string;
+};
+
+export type FaqItem = { question: string; answer: string };
+export type RelatedLink = { href: string; label: string };
 
 export type Publication = {
   publicationStatus: 'reviewed';
@@ -24,6 +41,11 @@ export type Publication = {
   relatedResource: { href: string; label: string };
   sources: readonly { label: string; href: string }[];
   sections: readonly EditorialSection[];
+  layout?: 'standard' | 'owner';
+  intro?: readonly string[];
+  banners?: { top?: ArticleBanner; middle?: ArticleBanner; bottom?: ArticleBanner };
+  faq?: readonly FaqItem[];
+  related?: readonly RelatedLink[];
 };
 
 const roleSections = (role: string, work: string, ownerDecisions: string): readonly EditorialSection[] => [
@@ -73,6 +95,7 @@ const roleSections = (role: string, work: string, ownerDecisions: string): reado
 ];
 
 import { oct22BlogPosts, oct22ResearchPosts } from './oct22-publications';
+import { dec8BlogPublications } from './article-blog-dec8-2026';
 import { oct25BlogPosts } from './oct25-blog-publications';
 import { oct26BlogPosts } from './oct26-blog-publications';
 import { oct27BlogPosts } from './oct27-blog-publications';
@@ -119,6 +142,7 @@ import { oct26ResearchPosts } from './oct26-research-publications';
 import { oct27ResearchPosts } from './oct27-research-publications';
 
 const sourceBlogPosts: readonly Publication[] = [
+  ...dec8BlogPublications,
   ...nov24BlogPublications,
   ...nov23BlogPublications,
   ...nov22BlogPublications,
