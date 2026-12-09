@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Travel Planning Virtual Assistants for Agencies and Busy Teams
+
+Organize travel options, confirmations and change decisions around the traveler’s approved itinerary.
+
+Scope to discuss
+- Itinerary preparation and reservation detail checks
+- Booking confirmation packet and document organization
+- Trip budget tracker with status updates
+
+Example to request
+Sample trip itinerary packet showing booking confirmations and a budget tracker (anonymized)
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

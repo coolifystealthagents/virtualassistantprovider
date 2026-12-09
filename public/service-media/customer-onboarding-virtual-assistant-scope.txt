@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Customer Onboarding Virtual Assistants from the Philippines
+
+Track welcome messages, access requests and first milestones so a new customer knows what comes next.
+
+Scope to discuss
+- What Your Onboarding VA Handles (paperwork collection, scheduling, welcome email sequences, account setup)
+- How We Match and Train Your Assistant (role scoping, SOP documentation, tool access setup)
+- Onboarding Workflow and Reporting (checklist tracking, completion status, handoff to your team)
+
+Example to request
+Sample onboarding checklist, a welcome email sequence template, and an account-setup completion log with client details redacted. Request from the client: their current onboarding steps, tools used, and typical delay points
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

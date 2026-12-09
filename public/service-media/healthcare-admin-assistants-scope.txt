@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Healthcare Administrative Virtual Assistants from the Philippines
+
+Coordinate patient-facing administrative work under the practice’s access and escalation rules.
+
+Scope to discuss
+- Scheduling and Patient Communication Support
+- Insurance Verification and Claims Follow-Up Tracking
+- Documentation Handling and Compliance-Aware Workflows
+
+Example to request
+Sample appointment scheduling log and insurance verification tracker, with patient details anonymized, plus a short note on how errors are flagged and escalated
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

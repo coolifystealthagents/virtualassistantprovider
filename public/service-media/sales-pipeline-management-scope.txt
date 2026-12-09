@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Virtual Sales Pipeline Management Assistants
+
+Keep opportunity stages, decision dates and next actions current for the sales team.
+
+Scope to discuss
+- Pipeline stage definitions and hygiene rules
+- CRM update and opportunity tracking workflow
+- Weekly pipeline status review cadence
+
+Example to request
+Anonymized pipeline report and CRM update log from an existing sales support client
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

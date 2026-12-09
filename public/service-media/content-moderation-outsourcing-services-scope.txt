@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Outsourced Content Moderation Support Staffed from the Philippines
+
+Review submitted content against an approved policy and route uncertain cases for a second decision.
+
+Scope to discuss
+- Moderation Guideline Setup and Calibration
+- Decision Logging and Escalation Handling
+- Accuracy Review and Reporting
+
+Example to request
+Sample moderation guideline sheet, a decision log showing escalated edge cases, and an accuracy review summary format
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

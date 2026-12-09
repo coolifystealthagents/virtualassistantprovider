@@ -8,11 +8,11 @@ import { serviceDetails } from '../../service-details';
 
 const baseUrl = 'https://virtualassistantprovider.com';
 
-export function generateStaticParams() {
+function originalParams() {
   return fleetServices.map((service) => ({ slug: service.slug }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+async function originalMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) return {};
@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
-export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
+async function OriginalService({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
@@ -212,3 +212,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     </>
   );
 }
+
+import {guides, guideMetadata, ServiceGuide} from "../_published/Guide";
+type RouteProps = Parameters<typeof OriginalService>[0];
+export async function generateStaticParams(){
+ const original=await originalParams();
+ const added=[{"slug": "lead-generation-virtual-assistant-philippines"}, {"slug": "customer-onboarding-virtual-assistant"}, {"slug": "onboarding-kickoff-scheduling-virtual-assistant"}, {"slug": "bookkeeping-assistants"}, {"slug": "accounts-payable-receivable-outsourcing"}, {"slug": "ecommerce-assistants"}, {"slug": "customer-support-assistants"}, {"slug": "customer-success-management-philippines"}, {"slug": "recruiting-assistants"}, {"slug": "healthcare-admin-assistants"}, {"slug": "marketing-assistants"}, {"slug": "paid-social-ad-management"}, {"slug": "financial-advisor-virtual-assistant"}, {"slug": "virtual-receptionist-service-outsourcing"}, {"slug": "executive-assistant-staffing"}, {"slug": "operations-assistant-staffing"}, {"slug": "sales-pipeline-management"}, {"slug": "market-research-reporting"}, {"slug": "content-moderation-outsourcing-services"}, {"slug": "graphic-design-agency"}, {"slug": "technical-writing-service"}, {"slug": "product-listing-optimization-service"}, {"slug": "sales-presentation-and-proposal-preparation"}, {"slug": "sales-reporting-and-kpi-tracking"}, {"slug": "content-localization-agency"}, {"slug": "bank-reconciliation-outsourcing"}, {"slug": "bas-preparation-support"}, {"slug": "travel-planning-virtual-assistant"}, {"slug": "order-processing-outsourcing-services"}, {"slug": "survey-administration-outsourcing-services"}, {"slug": "social-media-scheduling-via-hootsuite-or-buffer"}, {"slug": "ecommerce-sales-data-analysis-and-reporting-assistant"}];
+ const key=(p:Record<string,string>)=>"/services/"+p.slug;
+ return [...new Map([...original,...added].map(p=>[key(p),p] as const)).values()];
+}
+export async function generateMetadata(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];return page?guideMetadata(page):originalMetadata(props);}
+export default async function Page(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];if(!page)return OriginalService(props);return <><Header/><ServiceGuide page={page}/><Footer/></>;}

@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Lead generation assistants
+
+Build prospect lists a sales rep can use. Document why each contact fits, where the details came from and which records need verification before outreach.
+
+Scope to discuss
+- Prospect Research and List Building
+- Contact Enrichment and Verification
+- Outreach Support and Weekly Reporting
+
+Example to request
+Verified lead list sample showing source notes, enrichment fields, and outreach status columns
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

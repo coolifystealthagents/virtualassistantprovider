@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Social Media Post Scheduling Virtual Assistant
+
+Queue approved posts in the selected scheduling tool and verify the audience and release time.
+
+Scope to discuss
+- Platforms and scheduling tools supported
+- Batching and calendar planning
+- Review and approval process
+
+Example to request
+Redacted scheduling calendar or tool screenshot showing queued posts
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

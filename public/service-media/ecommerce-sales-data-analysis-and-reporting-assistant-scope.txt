@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Sales Data Analysis and Reporting Virtual Assistant
+
+Connect ecommerce sales changes to products, channels and time periods the team can investigate.
+
+Scope to discuss
+- Sales Data Review
+- Reports and Spreadsheets
+- Insights and Recommendations
+
+Example to request
+Sample sales report or spreadsheet with anonymized figures
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

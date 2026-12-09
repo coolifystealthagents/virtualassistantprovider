@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Survey Administration and Data Entry Support Services
+
+Prepare survey distribution, response handling and a documented reporting cutoff.
+
+Scope to discuss
+- Survey distribution, follow-up and response tracking
+- Data entry, cleaning and quality-check procedures
+- Turnaround times, accuracy targets and file handling
+
+Example to request
+Sample survey response log with a data quality check report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

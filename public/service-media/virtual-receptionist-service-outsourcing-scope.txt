@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Virtual Receptionist Support Built Around Your Call Flow
+
+Take useful messages, route callers and maintain the contact history behind each request.
+
+Scope to discuss
+- Call Answering and Message-Taking Standards
+- Routing Rules and Escalation Paths
+- Daily Call Log and Reporting
+
+Example to request
+Sample call handling log with a message-taking template, an example routing rules sheet, and a mock daily summary report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

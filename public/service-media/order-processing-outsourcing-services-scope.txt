@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Outsourced Order Processing Assistants from the Philippines
+
+Connect each order to its acceptance, fulfillment instructions and exception status.
+
+Scope to discuss
+- Order entry and order management system updates
+- Order status follow-up and customer confirmation emails
+- Exception handling for backorders, address errors and payment holds
+
+Example to request
+A sample daily order processing log showing orders entered, flagged exceptions and resolution times
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

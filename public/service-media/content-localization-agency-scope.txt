@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Content Localization Support with Philippine-Based Language Specialists
+
+Coordinate language adaptation, local review and approval without changing the meaning of source claims.
+
+Scope to discuss
+- Localized Page Adaptation and Cultural Review
+- Glossary and Style Guide Development
+- Reviewer QA and Revision Notes
+
+Example to request
+Localized sample page alongside its glossary, style guide excerpt, and reviewer QA notes showing what was changed and why
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

@@ -149,8 +149,10 @@ export default function ServicesPage() {
         </section>
 
         <CTA />
-      </main>
+      <ServiceCatalog/></main>
       <Footer />
     </>
   );
 }
+
+import ServiceCatalog from "./_published/Catalog";

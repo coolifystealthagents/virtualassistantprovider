@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Outsourced Bank Reconciliations
+
+Match statement entries with the ledger and keep unresolved differences visible for the accountant.
+
+Scope to discuss
+- Reconciliation process and frequency
+- Software and bank feed setup
+- Quality review and Success Manager oversight
+
+Example to request
+Redacted bank reconciliation report and exceptions log
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us

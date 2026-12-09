@@ -1,0 +1,19 @@
+Virtual Assistant Provider — Accounts Payable and Receivable Support
+
+Keep supplier payments and customer collections in separate queues with clear approval boundaries.
+
+Scope to discuss
+- AP and AR task breakdown
+- Invoice and payment workflow
+- Reporting and month-end handover
+
+Example to request
+Sample aged payables and receivables report
+
+Before the first handoff
+- Which system is the source of truth?
+- Who can approve an exception?
+- What should arrive at the end of the first cycle?
+
+Contact
+https://virtualassistantprovider.com/contact-us
