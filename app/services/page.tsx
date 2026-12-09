@@ -57,35 +57,7 @@ export default function ServicesPage() {
           media={<figure className="va-pagehero-media" data-tilt data-tilt-strength="3"><Image src="/images/professional-services/services-team-coordination-8872202.jpg" alt="Professional operations team coordinating client work around a laptop and shared notes" width={1800} height={1125} sizes="(max-width: 980px) calc(100vw - 32px), 38vw" priority /><figcaption>A defined queue makes interviews, access, coaching, and quality review more useful.</figcaption></figure>}
         />
 
-        <section className="va-section va-section--paper" id="service-list">
-          <div className="va-container">
-            <SectionHead
-              eyebrow="Choose by operating need"
-              title={<>Start with the recurring work.</>}
-              copy="Each guide covers tasks, inputs, controls, launch advice, and the decisions that remain with your team."
-            />
-            <div className="va-service-list">
-              {fleetServices.map((service, index) => (
-                <a
-                  className="va-service-row"
-                  href={`/services/${service.slug}`}
-                  key={service.slug}
-                  data-reveal
-                  style={{ '--va-delay': `${(index % 2) * 50}ms` } as CSSProperties}
-                >
-                  <div className="va-service-photo">
-                    <Image src={service.heroImage} alt={service.heroImageAlt} width={1600} height={900} sizes="(max-width: 760px) 100vw, 26vw" loading="lazy" />
-                  </div>
-                  <div className="va-service-copy">
-                    <h3>{service.title}</h3>
-                    <p>{service.summary}</p>
-                    <span>{roleTags[service.slug] || 'Support'} · Read the full guide ↗</span>
-                  </div>
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
+        <div id="service-list"><PhotoCatalog/></div>
 
         <section className="va-section">
           <div className="va-container">
@@ -149,10 +121,10 @@ export default function ServicesPage() {
         </section>
 
         <CTA />
-      <ServiceCatalog/></main>
+      </main>
       <Footer />
     </>
   );
 }
 
-import ServiceCatalog from "./_published/Catalog";
+import PhotoCatalog from "./_published/Catalog";

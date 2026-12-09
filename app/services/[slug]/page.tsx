@@ -26,6 +26,8 @@ async function originalMetadata({ params }: { params: Promise<{ slug: string }> 
 }
 
 async function OriginalService({ params }: { params: Promise<{ slug: string }> }) {
+  const directoryHero=directoryPhoto((await params).slug);
+
   const { slug } = await params;
   const service = fleetServices.find((item) => item.slug === slug);
   if (!service) notFound();
@@ -61,7 +63,7 @@ async function OriginalService({ params }: { params: Promise<{ slug: string }> }
               </div>
             </div>
             <figure className="va-detail-media" data-tilt data-tilt-strength="3">
-              <Image src={service.heroImage} alt={service.heroImageAlt} width={1600} height={900} sizes="(max-width: 980px) 100vw, 46vw" priority />
+              <Image src={directoryHero || (service.heroImage)} alt={directoryHero ? "" : (service.heroImageAlt)} width={1600} height={900} sizes="(max-width: 980px) 100vw, 46vw" priority />
               <figcaption>{service.heroImageAlt}</figcaption>
             </figure>
           </div>
@@ -223,3 +225,5 @@ export async function generateStaticParams(){
 }
 export async function generateMetadata(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];return page?guideMetadata(page):originalMetadata(props);}
 export default async function Page(props:RouteProps){const p=await props.params;const page=guides["/services/"+p.slug];if(!page)return OriginalService(props);return <><Header/><ServiceGuide page={page}/><Footer/></>;}
+
+import {directoryPhoto} from "../_published/DirectoryPhoto";
