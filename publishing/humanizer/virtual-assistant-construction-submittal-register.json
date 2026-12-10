@@ -1,0 +1,34 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-construction-submittal-register",
+  "before_path": "publishing/humanizer/virtual-assistant-construction-submittal-register.before.md",
+  "before_sha256": "f51a0d9d36bb7e187cbc9b18286a15661d0b9c3edf139539047f7e5ac2ff506a",
+  "audit_path": "publishing/humanizer/virtual-assistant-construction-submittal-register.audit.md",
+  "final_sha256": "ff44161bf8d51053dfc7e5bced8b900716b9266c1d07e16263b14f5204ec9015",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Optimizing Virtual Assistant Use for Construction Submittal Registers",
+    "What a submittal register does",
+    "Why the list slips",
+    "What a virtual assistant can own",
+    "What your team must keep",
+    "A simple weekly workflow",
+    "A table your VA can update",
+    "A prompt you can reuse",
+    "Guardrails for access and accuracy",
+    "How to measure progress",
+    "Start with one small lane",
+    "Common questions",
+    "How can virtual assistants ensure accuracy in submittal tracking?",
+    "What should a VA never do with a submittal register?",
+    "How many submittals should a VA handle at first?"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}

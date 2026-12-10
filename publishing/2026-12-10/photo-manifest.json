@@ -1,0 +1,17 @@
+{
+  "site": "virtualassistantprovider",
+  "date": "2026-12-10",
+  "photos": [
+    "/Users/teoadiputra/fleet/photo-pools/content-map/virtualassistantprovider/virtualassistantprovider.com-01.jpg",
+    "/Users/teoadiputra/fleet/photo-pools/content-map/virtualassistantprovider/virtualassistantprovider.com-02.jpg",
+    "/Users/teoadiputra/fleet/photo-pools/content-map/virtualassistantprovider/virtualassistantprovider.com-03.jpg",
+    "/Users/teoadiputra/fleet/photo-pools/content-map/virtualassistantprovider/virtualassistantprovider.com-04.jpg"
+  ],
+  "articles": [
+    {
+      "kind": "Blog",
+      "title": "Optimizing Virtual Assistant Use for Construction Submittal Registers",
+      "output": "/Users/teoadiputra/fleet/repos/virtualassistantprovider/public/thumbnails/december-10/virtual-assistant-construction-submittal-register.webp"
+    }
+  ]
+}
