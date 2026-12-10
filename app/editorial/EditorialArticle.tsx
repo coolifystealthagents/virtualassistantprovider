@@ -95,6 +95,9 @@ export function EditorialArticle({ post, children }: { post: Publication; childr
     { id: section.id, label: section.heading, level: 2 as const },
     ...(section.subheadings?.map((subheading) => ({ id: subheading.id, label: subheading.heading, level: 3 as const })) ?? []),
   ]);
+  const middleSectionIndex = post.sections.length > 1
+    ? Math.min(Math.max(1, Math.ceil(post.sections.length / 2) - 1), post.sections.length - 2)
+    : 0;
   if (owner) {
     if (post.faq?.length) toc.push({ id: 'faq-heading', label: 'FAQ', level: 2 });
   } else {
@@ -167,7 +170,7 @@ export function EditorialArticle({ post, children }: { post: Publication; childr
                   <h2 id={section.id}>{section.heading}</h2>
                   <SectionBody section={section} />
                 </section>
-                {index === 1 && middleBanner ? <OwnerBanner banner={middleBanner} slot="middle" /> : null}
+                {index === middleSectionIndex && middleBanner ? <OwnerBanner banner={middleBanner} slot="middle" /> : null}
               </Fragment>
             ))}
 
