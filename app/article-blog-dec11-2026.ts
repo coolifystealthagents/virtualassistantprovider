@@ -90,7 +90,7 @@ export const dec11BlogPublications: readonly Publication[] = [
           'The work is small, but it adds up. Each patient may need a portal login, a phone call, or a fax. One missing member ID can stop the whole row.',
           'Plans change their rules. A plan may cover a service in January and deny it in July. Staff must check the date of service, not last year\'s note.',
           'The queue also grows at busy times. New patients book before their records arrive. The front desk then checks cover while the patient waits.',
-          'The ADA says claim denials and requests for more information are common. Each one adds a new task to the same queue.',
+          'A claim can be denied or sent back for more information. Each one adds a new task to the same queue.',
         ],
       },
       {
@@ -129,7 +129,7 @@ export const dec11BlogPublications: readonly Publication[] = [
         id: 'a-tracker-your-va-can-keep',
         heading: 'A tracker your VA can keep',
         paragraphs: [
-          'Use one sheet with one row per patient. The table below uses fake data. It shows the six fields from your brief.',
+          'Use one sheet with one row per patient. The table below uses fake data. It shows the six fields your team needs.',
         ],
         blocks: [
           {
