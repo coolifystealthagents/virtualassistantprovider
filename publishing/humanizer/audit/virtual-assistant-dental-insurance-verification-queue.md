@@ -22,6 +22,8 @@ The final pass made two small wording repairs and left all facts, links, table r
 
 A bounded follow-up removed the opening Markdown H1 that repeated the page title. The owner rules bar a duplicate article title as a body heading. Prose, facts, links, the table, and the section order did not change; the reviewed source now begins at the first H2.
 
+A second bounded follow-up removed the internal phrase "from your brief" from the table setup. It referred to the assignment packet, not to the reader, so the sentence now says the table shows the six fields the team needs. The field list, sample rows, facts, links and headings are unchanged, and the Humanizer final hash was regenerated for the edited source.
+
 ## Facts preserved
 
 - The ADA describes coordination of benefits and lists eligibility verification among its dental insurance resources.

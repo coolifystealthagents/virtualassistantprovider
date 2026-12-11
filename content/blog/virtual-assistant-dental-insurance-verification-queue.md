@@ -71,7 +71,7 @@ If the queue grows past one person, [executive assistant staffing](https://virtu
 
 ## A tracker your VA can keep
 
-Use one sheet with one row per patient. The table below uses fake data. It shows the six fields from your brief.
+Use one sheet with one row per patient. The table below uses fake data. It shows the six fields your team needs.
 
 | Patient Name | Insurance Provider | Verification Status | Date Verified | VA Assigned | Notes |
 | --- | --- | --- | --- | --- | --- |
