@@ -1,0 +1,41 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-dental-insurance-verification-queue",
+  "before_path": "publishing/humanizer/virtual-assistant-dental-insurance-verification-queue.before.md",
+  "before_sha256": "c7de2fa05dfeefee0c8905ffc2013716450465e990c2f87faaf5cb33e6ace9da",
+  "audit_path": "publishing/humanizer/audit/virtual-assistant-dental-insurance-verification-queue.md",
+  "final_sha256": "de9a1a09867a867245e8cd89ea4efbe5ae6f331483a4c9703eb60741634b73da",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What the check covers",
+    "Why the queue backs up",
+    "Where a virtual assistant can help",
+    "What your team must keep",
+    "A simple daily workflow",
+    "A tracker your VA can keep",
+    "Train the VA on your rules",
+    "Keep patient data safe",
+    "Check the work",
+    "Common questions",
+    "What training do virtual assistants need for dental insurance verification?",
+    "Can a VA call a payer for me?",
+    "Can a VA quote the patient's final cost?",
+    "How many patients should a VA check each day?",
+    "Plan your next step"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1155,
+    "sentences": 120,
+    "average_sentence_words": 9.62,
+    "estimated_grade": 3.4,
+    "long_sentences": 0
+  }
+}
