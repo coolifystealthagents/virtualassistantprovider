@@ -153,7 +153,7 @@ export const dec11BlogPublications: readonly Publication[] = [
           'Training starts with your top five plans. Show the portal, the phone tree, and the words your office uses.',
           'Have the VA read the plan\'s provider manual for each common plan. Then ask the VA to explain the limits in their own words.',
           'Use a sample batch with fake patients. Check every row before the VA works live. Fix the script when you find the same gap twice.',
-          'The question "What training do virtual assistants need for dental insurance verification?" has a short answer. Teach the plans, the codes, the script, and the stop list. Then check real rows.',
+          'Training should cover your top plans, the CDT codes you use, the call script, and the stop list. Check the first live rows before the VA works alone.',
         ],
       },
       {
