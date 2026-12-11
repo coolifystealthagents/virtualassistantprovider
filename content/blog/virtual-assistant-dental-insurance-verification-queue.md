@@ -33,7 +33,7 @@ Plans change their rules. A plan may cover a service in January and deny it in J
 
 The queue also grows at busy times. New patients book before their records arrive. The front desk then checks cover while the patient waits.
 
-The ADA says claim denials and requests for more information are common. Each one adds a new task to the same queue.
+A claim can be denied or sent back for more information. Each one adds a new task to the same queue.
 
 ## Where a virtual assistant can help
 
