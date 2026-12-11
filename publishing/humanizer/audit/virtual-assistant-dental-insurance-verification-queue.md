@@ -30,6 +30,8 @@ A second bounded follow-up removed the internal phrase "from your brief" from th
 - The ADA says the CDT Code supports consistent documentation of dental treatment.
 - The ADA FAQ explains claim denials and EOB adjustments; the article does not claim denials are common, because the cited page makes no frequency claim.
 - A second bounded follow-up removed the unsupported frequency claim "The ADA says claim denials and requests for more information are common." The paragraph now says a claim can be denied or sent back for more information. It keeps the queue point and drops the attribution the cited ADA page does not support.
+
+A third bounded follow-up replaced the four-sentence training paragraph that repeated the FAQ question. The paragraph now runs two sentences: it lists the training topics and asks the team to check the first live rows. This keeps the training facts and fixes the owner paragraph-length check that the exact-commit rendered audit flagged.
 - The ADA says dental practices are HIPAA covered entities and that the Privacy, Security, and Breach Notification Rules apply. Its FAQ warns that unsecured text or email of images can risk a breach.
 - The CMS Medicare dental page is cited only for the public coverage context; the article does not claim Medicare covers routine dental care.
 - The sample table uses invented patient rows and the exact six required fields.

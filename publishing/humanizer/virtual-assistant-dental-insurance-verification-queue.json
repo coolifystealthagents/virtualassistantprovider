@@ -5,7 +5,7 @@
   "before_path": "publishing/humanizer/virtual-assistant-dental-insurance-verification-queue.before.md",
   "before_sha256": "c7de2fa05dfeefee0c8905ffc2013716450465e990c2f87faaf5cb33e6ace9da",
   "audit_path": "publishing/humanizer/audit/virtual-assistant-dental-insurance-verification-queue.md",
-  "final_sha256": "2f36f659ecb345d98438746acf3aa90d9beabad94ac4ed363dbd608eb0fe138e",
+  "final_sha256": "55b940412a1fff0390adfe354a8e1d0f87d318a8d1fd98d71512db2ef045818e",
   "passes": [
     "humanize",
     "audit",
@@ -32,10 +32,10 @@
   "plain_language_review": true,
   "facts_preserved": true,
   "metrics": {
-    "words": 1154,
-    "sentences": 120,
-    "average_sentence_words": 9.62,
-    "estimated_grade": 3.37,
+    "words": 1151,
+    "sentences": 119,
+    "average_sentence_words": 9.67,
+    "estimated_grade": 3.3,
     "long_sentences": 0
   }
 }
