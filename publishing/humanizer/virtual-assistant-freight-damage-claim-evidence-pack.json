@@ -1,0 +1,40 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-freight-damage-claim-evidence-pack",
+  "before_path": "publishing/humanizer/virtual-assistant-freight-damage-claim-evidence-pack.before.md",
+  "before_sha256": "eb11fb41c6cbfd29cec0896a157553318e3ac17b5b134b4d6eb04e2cd0ba15a9",
+  "audit_path": "publishing/humanizer/audit/virtual-assistant-freight-damage-claim-evidence-pack.md",
+  "final_sha256": "bee62f0c4982491c876e41f96364e7c8e814481bbc80e5fdf073f17c638a9ea4",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What a freight damage claim is",
+    "Photos alone are not a claim",
+    "The clock starts at receipt",
+    "The evidence you need",
+    "A tracker your VA can keep",
+    "Where a virtual assistant helps",
+    "What your VA must not decide",
+    "Best practices for a clean claim",
+    "Train the VA with one checklist",
+    "Common questions",
+    "What types of evidence should virtual assistants gather for freight damage claims?",
+    "Can a virtual assistant file the claim?",
+    "How long does a carrier have to answer?",
+    "Plan your next step"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1134,
+    "sentences": 119,
+    "average_sentence_words": 9.53,
+    "estimated_grade": 3.59,
+    "long_sentences": 0
+  }
+}
