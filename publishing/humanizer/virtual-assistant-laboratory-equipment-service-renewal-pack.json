@@ -1,0 +1,43 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-laboratory-equipment-service-renewal-pack",
+  "before_path": "publishing/humanizer/virtual-assistant-laboratory-equipment-service-renewal-pack.before.md",
+  "before_sha256": "bda4f59c4e5b42377af96478e41eafdc3d77dea36e21f9677d7adee50ba5c07f",
+  "audit_path": "publishing/humanizer/virtual-assistant-laboratory-equipment-service-renewal-pack.audit.md",
+  "final_sha256": "e6b2b14357ceb074b57600eb8b69a732f6eb139a7ce67ac60fefd37b2f450e0b",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Why a renewal date can slip",
+    "What goes in a renewal pack",
+    "Build one tracker for every machine",
+    "What a virtual assistant does each month",
+    "A monthly report that stays short",
+    "Check the dates the rules require",
+    "Set a review rhythm",
+    "Avoid four common mistakes",
+    "Name and store the pack",
+    "A made-up pack for one machine",
+    "Questions to ask before you renew",
+    "Keep access and data safe",
+    "FAQ",
+    "How can virtual assistants help prevent lapses in equipment service renewals?",
+    "Can a virtual assistant sign a service contract?",
+    "What should a manager check each month?",
+    "Plan your next step"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1139,
+    "sentences": 122,
+    "average_sentence_words": 9.34,
+    "estimated_grade": 3.8,
+    "long_sentences": 0
+  }
+}
