@@ -95,6 +95,7 @@ const roleSections = (role: string, work: string, ownerDecisions: string): reado
 ];
 
 import { oct22BlogPosts, oct22ResearchPosts } from './oct22-publications';
+import { dec13BlogPublications } from './article-blog-dec13-2026';
 import { dec8BlogPublications } from './article-blog-dec8-2026';
 import { dec10BlogPublications } from './article-blog-dec10-2026';
 import { dec11BlogPublications } from './article-blog-dec11-2026';
@@ -145,6 +146,7 @@ import { oct26ResearchPosts } from './oct26-research-publications';
 import { oct27ResearchPosts } from './oct27-research-publications';
 
 const sourceBlogPosts: readonly Publication[] = [
+  ...dec13BlogPublications,
   ...dec12BlogPublications,
   ...dec11BlogPublications,
   ...dec10BlogPublications,
