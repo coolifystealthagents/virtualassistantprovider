@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-services",
+  "before_path": "publishing/humanizer/virtual-assistant-services.before.md",
+  "before_sha256": "7d88ebe52d017054546f79a874ec4d371a14cb438507d18329d5987d49979f3a",
+  "audit_path": "publishing/humanizer/virtual-assistant-services.audit.md",
+  "final_sha256": "38954a5c13d70774c4c61fcf9c717bedb318e65f17d398673d5518d78620bd18",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of Virtual Assistant Services",
+    "Common Service Categories Offered",
+    "Benefits of Outsourcing Tasks",
+    "How to Select the Best Service Package",
+    "FAQ",
+    "What tasks can virtual assistant services cover?",
+    "How do virtual assistant services differ from freelancers?",
+    "What is the typical turnaround time for tasks?",
+    "How should we handle logins and private data?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
