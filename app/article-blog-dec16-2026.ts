@@ -144,7 +144,7 @@ export const dec16BlogPublications: readonly Publication[] = [
           "A solo helper may check their own work. Know which model you are buying.",
           "Ask who covers your helper when they are out. Find out if that person knows your tools and rules. Test the backup before you need it.",
           "Keep your own copy of each file and rule. Store logins in a tool your team controls. Do not let a helper hold the only key to an account.",
-          "When you need a senior helper for inbox, travel, and board prep, [executive assistant staffing](/services/executive-assistant-staffing) can be your next step. Map your weekly tasks first. Then ask which duties fit that role and which stay with your team.",
+          "When you need a senior helper for inbox, travel, and board prep, [executive assistant staffing](https://virtualassistantprovider.com/services/executive-assistant-staffing) can be your next step. Map your weekly tasks first. Then ask which duties fit that role and which stay with your team.",
           "Pick the package that names the work, the due time, and the handoff path. That simple mix keeps the role useful. It also makes the cost easy to check.",
         ],
       },
