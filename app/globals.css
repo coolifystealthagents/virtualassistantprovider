@@ -86,3 +86,8 @@
 .service-launch-list{display:grid;counter-reset:launch;gap:0;margin:0;padding:0;list-style:none;border-top:1px solid #d9e4ec}.service-launch-list li{counter-increment:launch;display:grid;grid-template-columns:64px 1fr;gap:22px;padding:26px 0;border-bottom:1px solid #d9e4ec}.service-launch-list li:before{content:counter(launch);display:grid;width:44px;height:44px;place-items:center;border-radius:50%;background:#17324d;color:#fff;font-weight:900}.service-launch-list h3{margin:0 0 8px;font-size:23px}.service-launch-list p{margin:0;color:#52657d;line-height:1.65}
 @media(max-width:800px){.links,.fleet-links{display:none!important}.mobile-navigation{display:block}.article-only-nav{min-height:64px}.article-only-nav nav{gap:12px}.article-only-nav nav a{font-size:13px}.services-index-hero .service-hero-grid{grid-template-columns:1fr}.service-index-card{min-height:0}}
 @media(max-width:520px){.article-only-logo{max-width:145px;font-size:13px}.article-only-nav nav{gap:8px}.article-only-nav nav a{font-size:12px}.service-launch-list li{grid-template-columns:48px 1fr;gap:12px}}
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root body main > section.va-capability-section > div.va-container > div.va-head > div > p.va-eyebrow{color:#9d3828!important}
+html:root body main > section.va-prep > div.va-container > div.va-head > div > p.va-eyebrow{color:#9d3828!important}
