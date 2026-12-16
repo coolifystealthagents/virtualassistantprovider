@@ -44,7 +44,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           data-domain="virtualassistantprovider.com"
           strategy="afterInteractive"
         />
-      </body>
+      <PostCoverAssets /></body>
     </html>
   );
 }
+
+import PostCoverAssets from "./PostCoverAssets";
