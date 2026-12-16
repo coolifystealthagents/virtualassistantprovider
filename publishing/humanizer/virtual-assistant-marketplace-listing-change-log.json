@@ -1,0 +1,38 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-marketplace-listing-change-log",
+  "before_path": "publishing/humanizer/virtual-assistant-marketplace-listing-change-log.before.md",
+  "before_sha256": "af9a0d5351b9e810016e7f2415690b7d6d2dd4fb971136a5d021040f2b08cde3",
+  "audit_path": "publishing/humanizer/virtual-assistant-marketplace-listing-change-log.audit.md",
+  "final_sha256": "160b535e6152a8de913b788bcce858cc1615b085eb3cb4dba798912f23992a78",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "What a listing change log is",
+    "Why tracking listing changes matters",
+    "Best practices for maintaining change logs",
+    "A simple table for listing changes",
+    "Tools and templates for effective change logging",
+    "Plan your next step",
+    "FAQ",
+    "What is the best way to document changes in a virtual assistant marketplace listing?",
+    "What should a change log entry include?",
+    "Who should approve a listing change?",
+    "How long should I keep the log?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true,
+  "metrics": {
+    "words": 1012,
+    "sentences": 103,
+    "average_sentence_words": 9.83,
+    "estimated_grade": 3.8,
+    "long_sentences": 0
+  }
+}
