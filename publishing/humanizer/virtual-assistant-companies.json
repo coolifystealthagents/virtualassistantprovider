@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "virtual-assistant-companies",
+  "before_path": "publishing/humanizer/virtual-assistant-companies.before.md",
+  "before_sha256": "720b226c320673c9b5ae3c4486cd7b00f4bc6167ae2fc15a7fbc127c40cca179",
+  "audit_path": "publishing/humanizer/virtual-assistant-companies.audit.md",
+  "final_sha256": "967ff37ebb6d3b62d81b55fa38ca077b9b89dba56e3a18d7e1b4bd7e512bebdc",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "What Defines a Virtual Assistant Company",
+    "Key Criteria for Evaluation",
+    "Comparing Company Offerings and Pricing",
+    "Questions to Ask Before Hiring",
+    "FAQ",
+    "How do virtual assistant companies vet their assistants?",
+    "What are common pricing models?",
+    "Can I switch assistants if needed?",
+    "What tasks should stay in-house?",
+    "How should we start?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
