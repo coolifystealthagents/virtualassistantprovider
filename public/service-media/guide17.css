@@ -219,3 +219,4 @@ body:has([data-reader17=legacy]) .ip-fit{display:grid;grid-template-columns:repe
 .pep-reader17 h3{margin-top:1.75em}
 .pep-reader17 li+li{margin-top:.85rem}
 .pep-reader17 table{display:block;overflow-x:auto}
+.vc-ledger{--lg-body:system-ui, -apple-system, "Segoe UI", sans-serif}.vc-ledger :is(td,.vc-intro,.vc-notes p,.vc-lead,.vc-reading p){font-family:var(--lg-body)!important;line-height:1.65}
