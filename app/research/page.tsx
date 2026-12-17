@@ -23,13 +23,14 @@ export default function Research() {
     url: `${baseUrl}/research`,
     mainEntity: { '@type': 'ItemList', numberOfItems: publishedResearchPosts.length, itemListElement: publishedResearchPosts.map((post, index) => ({ '@type': 'ListItem', position: index + 1, url: `${baseUrl}/research/${post.slug}`, name: post.title })) },
   };
-  if (!publishedResearchPosts.length) return <><Header /><main><h1>Research</h1><p>No articles are currently published.</p></main><Footer /></>;
+  
   const [featured, ...rest] = publishedResearchPosts;
 
-  return (
+  if (!publishedResearchPosts.length) return <><Header/><main><div style={{maxWidth:1080,margin:"0 auto",padding:"60px 5% 0"}}><h1 style={{fontSize:"clamp(34px,5vw,56px)",lineHeight:1.17}}>Research</h1><p style={{marginTop:18,fontSize:18,lineHeight:1.6}}>We checked 28 job ads in the US. We found “deadline” in 2 and “response” in 1. Here is what those words can tell us about the work.</p></div><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/virtual-assistant-escalation-response-time-matrix\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(28, 19, 34);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/virtual-assistant-escalation-response-time-matrix.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'Bricolage Grotesque', 'Bricolage Grotesque Fallback', 'Bricolage Grotesque', sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Do virtual assistant jobs mention urgent requests?</strong><span>Read the study &rarr;</span></span></a></div>"}} /></main><Footer/></>;
+return (
     <>
       <Header />
-      <main className="va-page" id="main-content">
+      <main className="va-page" id="main-content"><div dangerouslySetInnerHTML={{__html:"<div style=\"margin:32px auto;max-width:1080px;padding:0 5%\"><a href=\"/research/virtual-assistant-escalation-response-time-matrix\" style=\"display:flex;align-items:center;flex-wrap:wrap;gap:24px;color:rgb(28, 19, 34);padding:20px;background:white;border:1px solid #d6dce0;text-decoration:none\"><img src=\"/rs-data/virtual-assistant-escalation-response-time-matrix.webp\" alt=\"\" width=\"1200\" height=\"630\" style=\"width:min(100%,300px);height:auto;margin:0\"><span style=\"flex:1 1 240px;display:grid;gap:10px\"><b style=\"font-size:12px;line-height:1.4;letter-spacing:.1em\">DECEMBER 2026 &nbsp; / &nbsp; RESEARCH</b><strong style=\"font-family:'Bricolage Grotesque', 'Bricolage Grotesque Fallback', 'Bricolage Grotesque', sans-serif;font-size:clamp(22px,3vw,32px);line-height:1.22\">Do virtual assistant jobs mention urgent requests?</strong><span>Read the study &rarr;</span></span></a></div>"}} />
         <PageHero
           eyebrow="Reviewed evidence library"
           title={<>Research for planning Philippines-based teams.</>}
