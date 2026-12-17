@@ -6,5 +6,5 @@ export function guideMetadata(page:Guide):Metadata {
   return {title:{absolute:page.title+" | "+new URL(page.url).hostname.replace(/^www\./,"")},description:page.description,alternates:{canonical:page.url},openGraph:{title:page.title,description:page.description,url:page.url,images:[new URL(page.hero,page.url).href]}};
 }
 export function ServiceGuide({page}:{page:Guide}) {
-  return <><link rel="stylesheet" href="/service-media/guide17.css"/><div className="vc-ledger" data-service-guide="" dangerouslySetInnerHTML={{__html:page.html}} /></>;
+  return <><link rel="stylesheet" href="/service-media/guide17-1f46d585e.css"/><div className="vc-ledger" data-service-guide="" dangerouslySetInnerHTML={{__html:page.html}} /></>;
 }
