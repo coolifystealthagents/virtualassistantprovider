@@ -1,0 +1,29 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "slug": "belay-virtual-assistant",
+  "before_path": "publishing/humanizer/belay-virtual-assistant.before.md",
+  "before_sha256": "867dd50438a147cbcbfcaf8bb5aac6f0c7d76f35094b484a8ceb022aa61b99fc",
+  "audit_path": "publishing/humanizer/belay-virtual-assistant.audit.md",
+  "final_sha256": "c09ea1ff7d9068b5e6f0308dabd83469e2a0e113434a3ee5841954a9130b42d7",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Overview of Belay Virtual Assistant Services",
+    "Unique Features and Benefits",
+    "Client Success Stories",
+    "How to Get Started with Belay",
+    "FAQ",
+    "What differentiates Belay from other virtual assistant providers?",
+    "What services does Belay offer beyond virtual assistants?",
+    "How much does a Belay virtual assistant cost?",
+    "Can I start with part-time hours?",
+    "References"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
