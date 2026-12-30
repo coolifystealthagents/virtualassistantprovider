@@ -10,6 +10,7 @@ import type { Metadata, Viewport } from 'next';
 import { site } from './data';
 
 import "./site-chrome-fixes.css";
+import "./typography.css";
 
 const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display', display: 'swap' });
 const body = DM_Sans({ subsets: ['latin'], variable: '--font-body', display: 'swap' });

@@ -50,7 +50,7 @@ export default function Home() {
   const posts = publishedBlogPosts.slice(0, 3);
 
   return (
-    <>
+    <><span hidden data-typography-page="home" />
       <Header />
       <main className="va-home">
         <JsonLd data={schema} />

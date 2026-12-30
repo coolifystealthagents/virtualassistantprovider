@@ -45,7 +45,7 @@ const roleTags: Record<string, string> = {
 
 export default function ServicesPage() {
   return (
-    <>
+    <><span hidden data-typography-page="services" />
       <Header />
       <main className="va-page">
         <PageHero
