@@ -235,8 +235,8 @@ export default function Home() {
         <section className="va-section va-section--dark">
           <div className="va-container va-team">
             <figure className="va-team-media" data-tilt data-tilt-strength="2">
-              <img src="/brand/stealth-agents-team-bacolod.jpg" alt="Official StealthAgents team outside the Bacolod City Government Center" />
-              <figcaption>Official StealthAgents team · Bacolod City, Philippines</figcaption>
+              <img src="/section-images/M-PEOPLE-010.webp" alt="Assistant meeting with colleagues" />
+              <figcaption>StealthAgents · Illustrative team meeting</figcaption>
             </figure>
             <div className="va-team-copy" data-reveal>
               <p className="va-eyebrow va-eyebrow--light">People behind the role</p>
